@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clovis Commerce Studio</title>
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" data-reveal>
+    <a class="brand" href="#top" aria-label="Clovis home">
+      <span class="brand-mark">C</span>
+      <span>Clovis</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="#shop">Shop</a>
+      <a href="#social">Social</a>
+      <a href="#launch">Launch Kit</a>
+      <a href="#tryon">Try-On</a>
+      <a href="#quiz">Style Quiz</a>
+      <a href="#stories">Stories</a>
+      <a href="#checkout">Checkout</a>
+    </nav>
+    <div class="header-actions">
+      <button class="ghost-button theme-toggle" type="button" data-theme-cycle>Switch vibe</button>
+      <button class="ghost-button" type="button" data-scroll-target="#shop">Browse</button>
+      <button class="cart-button" type="button" aria-label="Open cart" data-cart-open>
+        Cart <span data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content" data-reveal>
+        <p class="eyebrow">Premium drop culture</p>
+        <h1 id="hero-title">A shop that feels expensive before the price appears.</h1>
+        <p class="hero-copy">
+          A Clovis commerce concept built for social discovery, mobile shoppers, creator proof,
+          and high-value products that feel worth saving, sharing, and buying.
+        </p>
+        <div class="hero-actions">
+          <button class="primary-button" type="button" data-scroll-target="#shop">Start shopping</button>
+          <button class="light-button" type="button" data-scroll-target="#tryon">Try a look</button>
+        </div>
+        <div class="hero-proof" aria-label="Premium store benefits">
+          <span>Pay in 4 ready</span>
+          <span>Creator approved</span>
+          <span>Fit studio preview</span>
+        </div>
+      </div>
+      <aside class="hero-panel" data-reveal aria-label="Today spotlight">
+        <span>Drop meter</span>
+        <strong data-drop-meter>84%</strong>
+        <small>Social-first energy, premium details, and a shopper journey with a little spark.</small>
+      </aside>
+      <div class="hero-card-float float-one" aria-hidden="true">Fresh picks</div>
+      <div class="hero-card-float float-two" aria-hidden="true">Fast cart</div>
+      <div class="hero-card-float float-three" aria-hidden="true">Brand pop</div>
+      <div class="scroll-cue" aria-hidden="true">
+        <span></span>
+        New arrivals below
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Store benefits">
+      <div class="ticker-track">
+        <span>Pop-up shop energy</span>
+        <span>Animated product drops</span>
+        <span>Surprise shopper moments</span>
+        <span>Color themes on demand</span>
+        <span>Cart with personality</span>
+        <span>Launch-day excitement</span>
+        <span>Creator proof</span>
+        <span>Mobile-first checkout</span>
+        <span>Virtual try-on studio</span>
+        <span>Color analysis match</span>
+        <span>Pop-up shop energy</span>
+        <span>Animated product drops</span>
+        <span>Surprise shopper moments</span>
+        <span>Color themes on demand</span>
+        <span>Cart with personality</span>
+        <span>Launch-day excitement</span>
+        <span>Creator proof</span>
+        <span>Mobile-first checkout</span>
+        <span>Virtual try-on studio</span>
+        <span>Color analysis match</span>
+      </div>
+    </section>
+
+    <section class="luxury-bar" aria-label="Premium store promises">
+      <div data-reveal>
+        <span>01</span>
+        <strong>Premium packaging</strong>
+        <p>Unboxing that looks good on camera.</p>
+      </div>
+      <div data-reveal>
+        <span>02</span>
+        <strong>Flexible payments</strong>
+        <p>High-ticket products feel easier to say yes to.</p>
+      </div>
+      <div data-reveal>
+        <span>03</span>
+        <strong>Social proof everywhere</strong>
+        <p>Creator clips, buyer notes, and live interest signals.</p>
+      </div>
+      <div data-reveal>
+        <span>04</span>
+        <strong>Try before buying</strong>
+        <p>Fit, shade, and styling previews reduce the fear of regret.</p>
+      </div>
+    </section>
+
+    <section class="section intro" id="launch">
+      <div class="section-heading" data-reveal>
+        <p class="eyebrow">Built for launch day</p>
+        <h2>A storefront that feels alive on day one.</h2>
+      </div>
+      <div class="client-grid">
+        <article class="client-note" data-reveal>
+          <span>Energy first</span>
+          <h3>Make the first few seconds count.</h3>
+          <p>Bold color, motion, product drops, and quick paths keep visitors curious enough to explore.</p>
+        </article>
+        <article class="client-note" data-reveal>
+          <span>Playful choices</span>
+          <h3>Give shoppers little reasons to click.</h3>
+          <p>Surprise picks, favorites, bundles, and animated feedback make browsing feel more memorable.</p>
+        </article>
+        <article class="client-note" data-reveal>
+          <span>Brand flexible</span>
+          <h3>Let any shop owner make it their own.</h3>
+          <p>Theme switching, reusable sections, and vivid product moments can flex across fashion, beauty, home, tech, or food brands.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="play-panel" aria-label="Interactive shop tools">
+      <div class="play-copy" data-reveal>
+        <p class="eyebrow">Shop playground</p>
+        <h2>Give buyers a reason to smile before checkout.</h2>
+        <p>Spin up a random pick, switch the vibe, or drop a starter bundle into the cart with one tap.</p>
+      </div>
+      <div class="play-actions" data-reveal>
+        <button class="play-button" type="button" data-random-pick>
+          <span>01</span>
+          Surprise product
+        </button>
+        <button class="play-button" type="button" data-theme-cycle>
+          <span>02</span>
+          Switch color vibe
+        </button>
+        <button class="play-button" type="button" data-bundle>
+          <span>03</span>
+          Add launch bundle
+        </button>
+      </div>
+    </section>
+
+    <section class="creator-feed" id="social" aria-labelledby="social-title">
+      <div class="section-heading" data-reveal>
+        <div>
+          <p class="eyebrow">Social commerce layer</p>
+          <h2 id="social-title">Built to look natural on TikTok, Instagram, and Pinterest.</h2>
+        </div>
+        <button class="primary-button dark" type="button" data-share="Clovis drop board">Share drop board</button>
+      </div>
+      <div class="reel-grid">
+        <article class="reel-card" data-reveal>
+          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=80" alt="Creator wearing a styled outfit" />
+          <div>
+            <span>GRWM clip</span>
+            <strong>42K saves</strong>
+            <p>Styled in 15 seconds, saved for payday.</p>
+          </div>
+        </article>
+        <article class="reel-card tall" data-reveal>
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=80" alt="Editorial fashion street style" />
+          <div>
+            <span>Creator pick</span>
+            <strong>8.7K shares</strong>
+            <p>The kind of card that feels native to a social feed.</p>
+          </div>
+        </article>
+        <article class="reel-card" data-reveal>
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=80" alt="Beauty products and makeup setup" />
+          <div>
+            <span>Routine proof</span>
+            <strong>96% would gift</strong>
+            <p>Soft proof for premium products with emotional value.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="feature-strip" aria-label="Featured collection">
+      <div class="feature-image" data-reveal></div>
+      <div class="feature-copy" data-reveal>
+        <p class="eyebrow">Worth the price</p>
+        <h2>Turn a small catalog into a premium buying journey.</h2>
+        <p>
+          Lead with editorial visuals, value signals, creator proof, and clear product choices.
+          Then keep the cart close, the feedback instant, and the next click obvious.
+        </p>
+        <div class="stats">
+          <span><strong>4.9</strong> buyer rating</span>
+          <span><strong>64%</strong> social research</span>
+          <span><strong>3</strong> shopping vibes</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="device-section" aria-label="Mobile shopping preview">
+      <div class="device-copy" data-reveal>
+        <p class="eyebrow">Mobile-first buyer journey</p>
+        <h2>Make the site feel like a brand app without needing an app.</h2>
+        <p>Quick saves, thumb-friendly actions, shareable products, and a sticky mobile bar make the store feel native to social shoppers.</p>
+        <button class="primary-button" type="button" data-scroll-target="#quiz">Find your vibe</button>
+      </div>
+      <div class="phone-shell" data-reveal aria-label="Mobile preview">
+        <div class="phone-top"></div>
+        <img src="https://images.unsplash.com/photo-1556742044-3c52d6e88c62?auto=format&fit=crop&w=800&q=80" alt="Mobile commerce checkout preview" />
+        <div class="phone-card">
+          <span>Live now</span>
+          <strong data-live-count>128</strong>
+          <small>shoppers viewing drops</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="fit-studio" id="tryon" aria-labelledby="tryon-title">
+      <div class="section-heading" data-reveal>
+        <div>
+          <p class="eyebrow">Fit studio</p>
+          <h2 id="tryon-title">Shop the look on a model that feels closer to you.</h2>
+        </div>
+        <button class="primary-button dark" type="button" data-look-add>Add full look</button>
+      </div>
+      <div class="fit-grid">
+        <div class="model-stage" data-reveal data-model-stage>
+          <div class="model-glow" aria-hidden="true"></div>
+          <img data-model-image src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=80" alt="Styled model preview" />
+          <div class="tryon-layer jacket" data-look-layer>cropped jacket</div>
+          <div class="tryon-layer sneaker" data-look-layer>sneaker pop</div>
+          <div class="fit-badge">
+            <span data-fit-score>94%</span>
+            <small>fit confidence</small>
+          </div>
+        </div>
+        <div class="fit-controls" data-reveal>
+          <div class="control-group">
+            <span>Choose model vibe</span>
+            <div class="choice-row">
+              <button class="active" type="button" data-model="petite">Petite</button>
+              <button type="button" data-model="curvy">Curvy</button>
+              <button type="button" data-model="tall">Tall</button>
+              <button type="button" data-model="athletic">Athletic</button>
+            </div>
+          </div>
+          <div class="control-group">
+            <span>Color analysis</span>
+            <div class="choice-row swatch-row">
+              <button class="active warm" type="button" data-tone="warm" aria-label="Warm undertone"></button>
+              <button class="cool" type="button" data-tone="cool" aria-label="Cool undertone"></button>
+              <button class="neutral" type="button" data-tone="neutral" aria-label="Neutral undertone"></button>
+              <button class="deep" type="button" data-tone="deep" aria-label="Deep contrast"></button>
+            </div>
+          </div>
+          <div class="control-group">
+            <span>Your size range</span>
+            <div class="choice-row">
+              <button type="button" data-size="XS-S">XS-S</button>
+              <button class="active" type="button" data-size="M-L">M-L</button>
+              <button type="button" data-size="XL-2X">XL-2X</button>
+              <button type="button" data-size="3X+">3X+</button>
+            </div>
+          </div>
+          <div class="analysis-card" data-analysis-card>
+            <span>Warm undertone match</span>
+            <h3>Try coral, cream, bright green, and gold accents.</h3>
+            <p>Best starter look: Field Runner, Market Tote, and Tempo Watch. The color mix gives outfit energy without feeling too loud.</p>
+          </div>
+          <div class="look-actions">
+            <button class="primary-button" type="button" data-look-add>Add full look</button>
+            <button class="light-button" type="button" data-share="My Clovis fit studio look">Share look</button>
+          </div>
+        </div>
+      </div>
+      <div class="look-strip" data-reveal aria-label="Shop the look items">
+        <article>
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=500&q=80" alt="Bright sneaker product" />
+          <span>Field Runner</span>
+        </article>
+        <article>
+          <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=500&q=80" alt="Tote bag product" />
+          <span>Market Tote</span>
+        </article>
+        <article>
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=500&q=80" alt="Watch product" />
+          <span>Tempo Watch</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section quiz-section" id="quiz">
+      <div class="section-heading" data-reveal>
+        <div>
+          <p class="eyebrow">Personal shopper</p>
+          <h2>Help every visitor find a product that feels made for them.</h2>
+        </div>
+      </div>
+      <div class="quiz-grid">
+        <div class="quiz-card" data-reveal>
+          <span>Choose your shopping mood</span>
+          <button type="button" data-quiz="status">I want status pieces</button>
+          <button type="button" data-quiz="calm">I want calm daily rituals</button>
+          <button type="button" data-quiz="creator">I want creator-ready products</button>
+          <button type="button" data-quiz="gift">I need a gift that looks expensive</button>
+        </div>
+        <div class="quiz-result" data-reveal data-quiz-result>
+          <span>Recommendation</span>
+          <h3>Pick a mood to unlock a curated cart.</h3>
+          <p>The recommendation will highlight a product, explain why it fits, and add a premium conversion cue.</p>
+          <button class="primary-button dark" type="button" data-random-pick>Try random pick</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shop-section" id="shop">
+      <div class="section-heading shop-heading" data-reveal>
+        <div>
+          <p class="eyebrow">Shop the demo</p>
+          <h2>Curated drops for the first collection.</h2>
+        </div>
+        <div class="filter-bar" aria-label="Product filters">
+          <button class="filter active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="style">Style</button>
+          <button class="filter" type="button" data-filter="care">Care</button>
+          <button class="filter" type="button" data-filter="tech">Tech</button>
+          <button class="filter" type="button" data-filter="home">Home</button>
+        </div>
+      </div>
+      <div class="shop-tools" data-reveal>
+        <button type="button" data-sort="premium">Sort premium first</button>
+        <button type="button" data-sort="social">Sort by social heat</button>
+        <button type="button" data-sort="value">Sort by best value</button>
+      </div>
+      <div class="product-grid" data-products></div>
+    </section>
+
+    <section class="bundle" id="checkout">
+      <div class="bundle-copy" data-reveal>
+        <p class="eyebrow">Premium conversion</p>
+        <h2>Bundle offers that feel like a shortcut to the good stuff.</h2>
+        <p>Give shoppers a guided option when they do not know where to start. This starter bundle brings together three launch-friendly picks with premium service cues.</p>
+        <ul class="bundle-perks">
+          <li>Gift wrap styling</li>
+          <li>Pay in 4 ready</li>
+          <li>Creator content angle included</li>
+        </ul>
+        <button class="primary-button dark" type="button" data-bundle>Add starter bundle</button>
+      </div>
+      <div class="bundle-stack" data-reveal aria-label="Starter bundle preview">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=620&q=80" alt="Minimal watch product" />
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=620&q=80" alt="Premium headphones product" />
+        <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=620&q=80" alt="Skincare bottle product" />
+      </div>
+    </section>
+
+    <section class="value-stack" aria-label="What makes the store worth the price">
+      <article data-reveal>
+        <span>Trust</span>
+        <h3>Every product has proof.</h3>
+        <p>Ratings, stock cues, social heat, and review-style copy reduce hesitation.</p>
+      </article>
+      <article data-reveal>
+        <span>Retention</span>
+        <h3>Loyalty feels built in.</h3>
+        <p>Wishlist, quiz results, bundles, and launch-list capture keep shoppers close.</p>
+      </article>
+      <article data-reveal>
+        <span>Shareability</span>
+        <h3>The store creates content moments.</h3>
+        <p>Creator cards, save counts, and share buttons make the catalog feel social-ready.</p>
+      </article>
+    </section>
+
+    <section class="section stories" id="stories">
+      <div class="section-heading" data-reveal>
+        <p class="eyebrow">Shop owner proof</p>
+        <h2>For brands that need to feel exciting fast.</h2>
+      </div>
+      <div class="story-grid">
+        <article class="story" data-reveal>
+          <img src="https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?auto=format&fit=crop&w=900&q=80" alt="Customer paying at a modern store counter" />
+          <div>
+            <span>Retail ready</span>
+            <h3>"The shop finally feels ready for real conversations."</h3>
+            <p>Founder teams can move from idea to buyer feedback with a polished first impression.</p>
+          </div>
+        </article>
+        <article class="story" data-reveal>
+          <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=900&q=80" alt="Creative team reviewing a brand launch" />
+          <div>
+            <span>Brand flexible</span>
+            <h3>"It does not lock us into one kind of product."</h3>
+            <p>The layout works for boutique goods, skincare, accessories, tech, studio products, and curated home items.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="newsletter" data-reveal>
+      <p class="eyebrow">Launch list</p>
+      <h2>Get early access to the next Clovis collection.</h2>
+      <form class="signup" data-signup>
+        <label class="sr-only" for="email">Email address</label>
+        <input id="email" type="email" placeholder="founder@brand.com" required />
+        <button class="primary-button" type="submit">Join list</button>
+      </form>
+      <p class="form-message" data-form-message aria-live="polite"></p>
+    </section>
+  </main>
+
+  <aside class="cart-drawer" aria-label="Shopping cart" aria-hidden="true" data-cart>
+    <div class="cart-header">
+      <div>
+        <span class="eyebrow">Your cart</span>
+        <h2>Ready to checkout</h2>
+      </div>
+      <button class="icon-button" type="button" aria-label="Close cart" data-cart-close>&times;</button>
+    </div>
+    <div class="cart-items" data-cart-items></div>
+    <div class="cart-empty" data-cart-empty>
+      <p>Your cart is waiting for its main character.</p>
+      <button class="ghost-button" type="button" data-scroll-target="#shop" data-cart-close>Browse products</button>
+    </div>
+    <div class="cart-footer">
+      <div class="subtotal">
+        <span>Subtotal</span>
+        <strong data-cart-total>$0</strong>
+      </div>
+      <button class="primary-button full" type="button" data-checkout>Checkout preview</button>
+      <div class="cart-trust">
+        <span>Secure checkout preview</span>
+        <span>Pay in 4 ready</span>
+        <span>Premium unboxing promise</span>
+      </div>
+      <small>Checkout is paused for this preview.</small>
+    </div>
+  </aside>
+  <div class="overlay" data-overlay></div>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+
+  <nav class="mobile-shop-bar" aria-label="Mobile shopping shortcuts">
+    <button type="button" data-random-pick>Surprise</button>
+    <button type="button" data-scroll-target="#social">Social</button>
+    <button type="button" data-scroll-target="#tryon">Try-on</button>
+    <button type="button" data-cart-open>Cart <span data-cart-count-mobile>0</span></button>
+  </nav>
+
+  <footer class="site-footer">
+    <a class="brand" href="#top">
+      <span class="brand-mark">C</span>
+      <span>Clovis</span>
+    </a>
+    <p>Commerce for startup launches, shop owners, and growing brands.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
